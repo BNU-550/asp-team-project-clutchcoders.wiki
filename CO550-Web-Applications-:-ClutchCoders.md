@@ -28,7 +28,7 @@ This is a simple online shop that sells exclusively motorbikes. We want to provi
 * 	FAQ 
 * 	Scrolling motorcycle logo bar – brings you to a filtered search of that brand 
 
-Optional requirements: 
+###Optional requirements: 
 *       User log in 
 * 	User can select products and add to the shopping basket 
 * 	User can check the shopping basket, can remove items and buy items 
