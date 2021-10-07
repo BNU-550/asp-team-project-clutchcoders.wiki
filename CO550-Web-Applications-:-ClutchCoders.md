@@ -3,5 +3,5 @@
 Team members : 
 * Kate Turton | Project Manager
 * Matthew Driver | Lead Programmer
-* Vincent Assolutissimamente | Supreme Premium Lead Major Head Critical Lead Designer (v important)
+* Vincent Assolutissimamente | Supreme Premium Lead Major Head Critical Lead Designer
 
