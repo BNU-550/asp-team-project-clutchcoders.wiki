@@ -1,4 +1,5 @@
  # ClutchCoders 🥇 
+CO550 Web Applications : ClutchCoders
 
 Team members : 
 * Kate Turton | Project Manager
