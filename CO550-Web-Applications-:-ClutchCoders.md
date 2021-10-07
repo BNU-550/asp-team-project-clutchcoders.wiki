@@ -1,2 +1,7 @@
  # ClutchCoders 🥇 
 
+Team members : 
+* Kate Turton | Project Manager
+* Matthew Driver | Lead Programmer
+* Vincent Assolutissimamente | Supreme Premium Lead Major Head Designer  
+
