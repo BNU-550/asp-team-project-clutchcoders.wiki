@@ -4,7 +4,7 @@ CO550 Web Applications : ClutchCoders
 Team members : 
 * Kate Turton | Project Manager
 * Matthew Driver | Lead Programmer
-* Vincent Assolutissimamente | Supreme Premium Stinky Stupid Lead Major Head Critical Lead Designer
+* Vincent Assolutissimamente | Supreme Premium Lead Major Super Head Critical Lead Designer
 
 
 # Background with  List of Requirements
