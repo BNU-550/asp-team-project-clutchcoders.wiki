@@ -44,7 +44,7 @@ The design structure will ensure that the database system can be effectively man
 * 	Email list 
 * 	Twitter plug in feed 
 * 	New releases page 
-* 	Fake advertisements 
+* 	Pop-up advertisements 
 * 	Similar products scroll bar under each product description 
 * 	Wish list basket 
 * 	Motorbike accessories 
