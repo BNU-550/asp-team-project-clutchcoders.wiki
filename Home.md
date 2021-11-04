@@ -33,13 +33,13 @@ The design structure will ensure that the database system can be effectively man
 * 	About us page 
 * 	Browse page 
 * 	FAQ 
-* 	Scrolling motorcycle logo bar – brings you to a filtered search of that brand
 *       User log in 
 * 	User can select products and add to the shopping basket 
 * 	User can check the shopping basket, can remove items and buy items 
 
 ### Optional requirements: 
 
+* 	Scrolling motorcycle logo bar – brings you to a filtered search of that brand
 * 	Leave a review/rating 
 * 	Email list 
 * 	Twitter plug in feed 
